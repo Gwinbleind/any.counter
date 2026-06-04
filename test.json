@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1780554593436_2",
+    "name": "redlight",
+    "colorIndex": 0,
+    "counters": [
+      {
+        "id": "1780554595386_4",
+        "name": "One",
+        "count": 1,
+        "colorIndex": 0
+      },
+      {
+        "id": "1780554598203_6",
+        "name": "Two",
+        "count": 2,
+        "colorIndex": 1
+      },
+      {
+        "id": "1780554616868_10",
+        "name": "Three",
+        "count": 3,
+        "colorIndex": 3
+      }
+    ]
+  }
+]

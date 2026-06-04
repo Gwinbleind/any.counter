@@ -1,0 +1,11 @@
+{
+  "appId": "any.counter",
+  "appName": "Counter",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
